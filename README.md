@@ -1,0 +1,1 @@
+# Deprem-G-venli-B-lge-Tespit-Sistemi-Geli-tirme-Raporu
